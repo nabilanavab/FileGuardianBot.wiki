@@ -6,6 +6,24 @@ Join [File Guardian Bot](https://telegram.dog/fileGuardianBot) – the complete 
 
 Don't settle for less when it comes to data security. Experience a new level of control and confidentiality with File Guardian Bot. [Click here](https://telegram.dog/fileGuardianBot) to explore and safeguard your information today.
 
-SOURCE CODE: github.com/nabilanavab/FileGuardianBot
 
-[SOURCE CODE](github.com/nabilanavab)
+## Follow these rapid steps to deploy your bot on render.com:
+
+- GitHub Repository Fork:
+   -    Fork the repository to your personal GitHub account.
+
+- Create a New Web Server on Render.com:
+   -    Navigate to Render.com and create a new web server.
+   -    Connect this web server to your GitHub repository, configuring it to handle your bot's dynamic content.
+
+- Configure Environment Variables and Deploy:
+   -    Access your Render.com dashboard, dive into web server settings.
+   -    Set up any essential environment variables your bot might need.
+   -##     Effortlessly deploy your bot by hitting a single button, and watch it come to life on the web.
+
+    Monitor Uptime with UptimeRobot.com:
+        Sign in to UptimeRobot.com or create an account if you haven't already.
+        Integrate your hosted bot's URL into UptimeRobot for continuous monitoring.
+        Stay informed about your bot's availability, ensuring a seamless user experience.
+
+In less than 5 minutes, your bot will be deployed on a dynamic web server, 

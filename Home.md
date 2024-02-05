@@ -11,15 +11,18 @@ Don't settle for less when it comes to data security. Experience a new level of 
 
 - GitHub Repository Fork:
    -    Fork the repository to your personal GitHub account.
+   -    Url: https://github.com/nabilanavab/fileGuardianBot
 
 - Create a New Web Server on Render.com:
    -    Navigate to Render.com and create a new web server.
    -    Connect this web server to your GitHub repository, configuring it to handle your bot's dynamic content.
+   -    Url: https://render.com/
 
 - Configure Environment Variables and Deploy:
    -    Access your Render.com dashboard, dive into web server settings.
    -    Set up any essential environment variables your bot might need.
-   -##     Effortlessly deploy your bot by hitting a single button, and watch it come to life on the web.
+   -    Effortlessly deploy your bot by hitting a single button, and watch it come to life on the web.
+   -    Url: https://uptimerobot.com/
 
     Monitor Uptime with UptimeRobot.com:
         Sign in to UptimeRobot.com or create an account if you haven't already.
